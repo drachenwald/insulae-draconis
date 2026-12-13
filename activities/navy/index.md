@@ -69,11 +69,6 @@ Email: [id-navy-clerk@insulaedraconis.org](mailto:rowan.weston@gmail.com)
 	    <td>H.M.S. The Red Vixen</td>
      </tr>
      <tr>
-        <td>Jasper Rose</td>
-        <td>The North Sea and British Channel</td>
-        <td>H.H.S Black Swan</td>
-     </tr>
-     <tr>
        <td>Wyatt of Dun in Mara</td>
        <td>Coast Of Donegal</td>
        <td>H.H.S The Wave Dancer</td>
@@ -163,10 +158,6 @@ Email: [id-navy-clerk@insulaedraconis.org](mailto:rowan.weston@gmail.com)
 <tr>
 <td>Thora Greylock</td>
 <td>KrAjkr</td>
-</tr>
-<tr>
-<td>Wolfram Burkhardt von Falkenstein</td>
-<td>Aerys</td>
 </tr>
 <tr>
 <td>Pól ó Briain</td>
