@@ -3,7 +3,7 @@ title: Finding a local group
 subtitle: Find the Barony, Shire or College closest to you
 prevurl: /Library/UsefulResources/findingalocalgroup.html
 ---
-<link rel="preconnect" href="https://dis.drachenwald.sca.org" />
+<link rel="preconnect" href="https://dis.drachenwald.org" />
 
 These are the local groups around the United Kingdom, Ireland, and Iceland. You are welcome to get in touch with anyone listed – the Newcomer welcome officer (Chatelaine/Castellan) or local group President (Seneschal) are a good place to start.
 
@@ -102,4 +102,4 @@ The Shire of Mynydd Gwyn is the group covering Wales and the West of England.
 [Visit the Mynydd Gwyn Website](http://www.mynydd-gwyn.org.uk/)
 
 
-<script src="https://scripts.drachenwald.sca.org/regnum/regnum-fetch.js"></script>
+<script src="https://scripts.drachenwald.org/regnum/regnum-fetch.js"></script>
