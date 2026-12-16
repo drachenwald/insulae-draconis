@@ -20,6 +20,6 @@ Advertisements cost £12 annually for a half-page for SCA members, and £24 a ye
 
 ## The small print
 
-The Baelfyr is a publication of Insulae Draconis, of the SCA UK CIC. This newsletter is not a corporate publication of the SCA UK CIC, and does not delineate SCA policies. © Copyright 2026 SCA UK CIC.
+The Baelfyr is a publication of Insulae Draconis, of the SCA UK CIC. This newsletter is not a corporate publication of the SCA UK CIC, and does not delineate SCA policies. © Copyright <script>document.write(new Date().getFullYear())</script> SCA UK CIC.
 
 For more information on reprinting letters, artwork and articles from this publication, please contact the Chronicler, who will assist you in contacting the original creator of the piece. Please respect the rights of our contributors.
