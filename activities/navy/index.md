@@ -122,6 +122,9 @@ Email: [id-navy-clerk@insulaedraconis.org](mailto:rowan.weston@gmail.com)
 <tr><td>Pernel Chaloner</td>
 <td>H.M.S Golden Devil</td>
 </tr>
+<tr><td>Ceallach ingen Domhnaill</td>
+<td>The Bard of Salisbury</td>
+</tr>
    </table>
 
 # Letter of Marque/Reprisal
